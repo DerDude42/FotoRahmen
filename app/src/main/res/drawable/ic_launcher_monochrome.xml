@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Einfarbige Variante für „Designte App-Symbole“ (Android 13+). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M38,35L54,25.5L70,35"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,25.5m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <!-- Rahmen als Ring -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M29.5,33h49v43h-49z M36,39.5v30h36v-30z" />
+    <!-- Sonne und Berge -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62.5,48m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38.5,67V62L46.5,51.5L52.5,60.3L60,54.5L69.5,64.5V67z" />
+</vector>

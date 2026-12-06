@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kleiner Holz-Bilderrahmen mit Landschaftsbild, an einem Nagel aufgehängt.
+     Alles liegt in der sicheren Zone (Mitte 66×66 von 108×108). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Aufhängeschnur -->
+    <path
+        android:pathData="M38,35L54,25.5L70,35"
+        android:strokeColor="#1B3A41"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <!-- Nagel -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M54,25.5m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+
+    <!-- Schatten des Rahmens -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M31.5,35.5h48v43h-48z" />
+
+    <!-- Rahmen: dunkle Außenkante, Holzfläche, helle Innenkante -->
+    <path
+        android:fillColor="#6B3F18"
+        android:pathData="M29.5,33h49v43h-49z" />
+    <path
+        android:fillColor="#B0703A"
+        android:pathData="M31,34.5h46v40h-46z" />
+    <path
+        android:fillColor="#8A5426"
+        android:pathData="M35,38.5h38v32h-38z" />
+
+    <!-- Passepartout -->
+    <path
+        android:fillColor="#FBF7EE"
+        android:pathData="M36,39.5h36v30h-36z" />
+
+    <!-- Bild: Himmel -->
+    <path
+        android:fillColor="#8ED1F2"
+        android:pathData="M38.5,42h31v25h-31z" />
+    <!-- Sonne -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M62.5,48m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+    <!-- Hinterer Berg -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M50,67L60,54.5L69.5,64.5V67z" />
+    <!-- Vorderer Berg -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M38.5,67V62L46.5,51.5L57,67z" />
+    <!-- Schneekappe -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46.5,51.5L44,54.8L45.6,55.6L46.5,54.4L47.6,55.8L49.1,54.8z" />
+</vector>

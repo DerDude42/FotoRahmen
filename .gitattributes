@@ -1,0 +1,4 @@
+# Gradle-Wrapper-Skript muss LF behalten (sonst auf Linux/macOS nicht ausf?hrbar)
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary

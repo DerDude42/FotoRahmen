@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="range_entries">
+        <item>Alle Fotos</item>
+        <item>Letzter Monat</item>
+        <item>Letzte 3 Monate</item>
+        <item>Letzte 12 Monate</item>
+        <item>Dieses Jahr</item>
+        <item>An diesem Tag (alle Jahre, ±3 Tage)</item>
+        <item>Benutzerdefiniert</item>
+    </string-array>
+    <string-array name="range_values">
+        <item>all</item>
+        <item>last_month</item>
+        <item>last_3_months</item>
+        <item>last_year</item>
+        <item>this_year</item>
+        <item>on_this_day</item>
+        <item>custom</item>
+    </string-array>
+
+    <string-array name="order_entries">
+        <item>Zufällig</item>
+        <item>Neueste zuerst</item>
+        <item>Älteste zuerst</item>
+    </string-array>
+    <string-array name="order_values">
+        <item>random</item>
+        <item>newest</item>
+        <item>oldest</item>
+    </string-array>
+
+    <string-array name="interval_entries">
+        <item>5 Sekunden</item>
+        <item>10 Sekunden</item>
+        <item>15 Sekunden</item>
+        <item>30 Sekunden</item>
+        <item>1 Minute</item>
+        <item>2 Minuten</item>
+        <item>5 Minuten</item>
+        <item>10 Minuten</item>
+        <item>30 Minuten</item>
+        <item>1 Stunde</item>
+    </string-array>
+    <string-array name="interval_values">
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+        <item>120</item>
+        <item>300</item>
+        <item>600</item>
+        <item>1800</item>
+        <item>3600</item>
+    </string-array>
+
+    <string-array name="fade_entries">
+        <item>Keine</item>
+        <item>Kurz (0,5 s)</item>
+        <item>Normal (1 s)</item>
+        <item>Lang (2 s)</item>
+        <item>Sehr lang (4 s)</item>
+    </string-array>
+    <string-array name="fade_values">
+        <item>0</item>
+        <item>500</item>
+        <item>1000</item>
+        <item>2000</item>
+        <item>4000</item>
+    </string-array>
+
+    <string-array name="video_max_entries">
+        <item>Vollständig abspielen</item>
+        <item>15 Sekunden</item>
+        <item>30 Sekunden</item>
+        <item>1 Minute</item>
+        <item>2 Minuten</item>
+    </string-array>
+    <string-array name="video_max_values">
+        <item>0</item>
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+        <item>120</item>
+    </string-array>
+
+    <string-array name="screen_gesture_entries">
+        <item>Keine</item>
+        <item>Doppeltippen (aus) / Tippen (an)</item>
+        <item>Wischen über Lichtsensor (aus/an)</item>
+        <item>Beides</item>
+    </string-array>
+    <string-array name="screen_gesture_values">
+        <item>none</item>
+        <item>tap</item>
+        <item>light</item>
+        <item>both</item>
+    </string-array>
+
+    <string-array name="light_sensitivity_entries">
+        <item>Niedrig (Hand muss den Sensor fast abdecken)</item>
+        <item>Mittel</item>
+        <item>Hoch (reagiert schon auf Schatten)</item>
+    </string-array>
+    <string-array name="light_sensitivity_values">
+        <item>low</item>
+        <item>medium</item>
+        <item>high</item>
+    </string-array>
+
+    <string-array name="scale_entries">
+        <item>Ganzes Bild zeigen (schwarze Ränder)</item>
+        <item>Bildschirm füllen (Ränder abschneiden)</item>
+    </string-array>
+    <string-array name="scale_values">
+        <item>fit</item>
+        <item>fill</item>
+    </string-array>
+</resources>

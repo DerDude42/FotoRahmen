@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        app:key="folders_category"
+        app:title="Ordner"
+        app:iconSpaceReserved="false">
+        <Preference
+            app:key="add_folder"
+            app:persistent="false"
+            app:order="10000"
+            app:title="+ Ordner hinzufügen"
+            app:summary="Alle Fotos und Videos darin (inkl. Unterordner) werden gezeigt"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Auswahl" app:iconSpaceReserved="false">
+        <ListPreference
+            app:key="range"
+            app:title="Zeitraum"
+            app:defaultValue="all"
+            app:entries="@array/range_entries"
+            app:entryValues="@array/range_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:key="range_from"
+            app:persistent="false"
+            app:title="Von"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:key="range_to"
+            app:persistent="false"
+            app:title="Bis"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="order"
+            app:title="Reihenfolge"
+            app:defaultValue="random"
+            app:entries="@array/order_entries"
+            app:entryValues="@array/order_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Diashow" app:iconSpaceReserved="false">
+        <ListPreference
+            app:key="interval"
+            app:title="Wechselzeit"
+            app:defaultValue="10"
+            app:entries="@array/interval_entries"
+            app:entryValues="@array/interval_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="fade"
+            app:title="Überblendung"
+            app:defaultValue="1000"
+            app:entries="@array/fade_entries"
+            app:entryValues="@array/fade_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="scale"
+            app:title="Bilddarstellung"
+            app:defaultValue="fit"
+            app:entries="@array/scale_entries"
+            app:entryValues="@array/scale_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Videos" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat
+            app:key="videos_enabled"
+            app:title="Videos abspielen"
+            app:defaultValue="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="video_sound"
+            app:title="Ton abspielen"
+            app:defaultValue="false"
+            app:dependency="videos_enabled"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="video_max"
+            app:title="Maximale Videolänge"
+            app:defaultValue="0"
+            app:dependency="videos_enabled"
+            app:entries="@array/video_max_entries"
+            app:entryValues="@array/video_max_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Einblendungen" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat
+            app:key="show_date"
+            app:title="Aufnahmedatum anzeigen"
+            app:defaultValue="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat
+            app:key="show_clock"
+            app:title="Uhrzeit anzeigen"
+            app:defaultValue="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Bildschirm aus/an" app:iconSpaceReserved="false">
+        <ListPreference
+            app:key="screen_gesture"
+            app:title="Geste"
+            app:defaultValue="tap"
+            app:entries="@array/screen_gesture_entries"
+            app:entryValues="@array/screen_gesture_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="light_sensitivity"
+            app:title="Empfindlichkeit Lichtsensor"
+            app:defaultValue="medium"
+            app:entries="@array/light_sensitivity_entries"
+            app:entryValues="@array/light_sensitivity_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:key="light_test"
+            app:persistent="false"
+            app:selectable="false"
+            app:title="Sensor-Test"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:key="screen_gesture_info"
+            app:persistent="false"
+            app:selectable="false"
+            app:summary="Der Bildschirm wird schwarz und maximal abgedunkelt, die App bleibt aktiv, damit sie auf die Geste zum Einschalten reagieren kann. Wischen über den Lichtsensor: Hand kurz über den oberen Rand neben der Kamera bewegen – funktioniert nicht in sehr dunklen Räumen."
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Nachtruhe" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat
+            app:key="night_enabled"
+            app:title="Nachtruhe aktivieren"
+            app:summary="Bildschirm wird schwarz und auf minimale Helligkeit gedimmt. Antippen weckt ihn für 5 Minuten."
+            app:defaultValue="false"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:key="night_start"
+            app:persistent="false"
+            app:dependency="night_enabled"
+            app:title="Beginn"
+            app:iconSpaceReserved="false" />
+        <Preference
+            app:key="night_end"
+            app:persistent="false"
+            app:dependency="night_enabled"
+            app:title="Ende"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+</PreferenceScreen>
